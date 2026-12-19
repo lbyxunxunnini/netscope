@@ -3,3 +3,7 @@ dist/
 .DS_Store
 *.tsbuildinfo
 .env
+
+# Local AI instructions
+/AGENTS.md
+/CLAUDE.md
